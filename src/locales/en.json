@@ -1,0 +1,98 @@
+{
+  "auth": {
+    "title": "UNO Neon Arena",
+    "subtitle": "Play UNO online with real players or bots",
+    "signInGoogle": "Sign in with Google",
+    "signInPlay": "Sign in with Play Games",
+    "signInGuest": "Continue as Guest",
+    "loading": "Connecting…",
+    "errorFailed": "Sign in failed. Please try again.",
+    "errorUnknown": "Something went wrong. Please try again."
+  },
+  "nick": {
+    "title": "Choose a Nickname",
+    "subtitle": "Other players will see this. Can't be changed later.",
+    "placeholder": "e.g. NeonWolf",
+    "checking": "Checking…",
+    "available": "Available ✔",
+    "taken": "Taken ✘",
+    "tooShort": "At least 3 characters",
+    "invalid": "Letters, numbers and _ only",
+    "confirm": "Enter the Arena"
+  },
+  "menu": {
+    "level": "Level",
+    "points": "Points",
+    "play": "Play",
+    "friends": "Friends",
+    "settings": "Settings",
+    "logout": "Logout",
+    "rooms": "Game Rooms",
+    "createRoom": "Create Room",
+    "quickPlay": "Quick Play",
+    "lang": "Language"
+  },
+  "rooms": {
+    "1v1": "Duel (1v1)",
+    "3p": "3 Players",
+    "4p": "4 Players",
+    "5p": "5 Players",
+    "6p": "6 Players",
+    "players": "players",
+    "join": "Join",
+    "waiting": "Waiting…",
+    "tabOnline": "Online Players",
+    "tabBots": "Play vs Bots",
+    "createNew": "Create New Room",
+    "openRooms": "Open Rooms",
+    "noRooms": "No open rooms. Create one above!",
+    "full": "Full",
+    "youPlus": "You + {{count}} bots",
+    "quickPlay4": "Quick Play (4 players)",
+    "selectMode": "Select Game Mode",
+    "duel": "Duel",
+    "players4": "4 Players",
+    "players6": "6 Players",
+    "players8": "8 Players"
+  },
+  "friends": {
+    "title": "Friends",
+    "search": "Search by nickname…",
+    "send": "Add",
+    "invite": "Invite",
+    "online": "Online",
+    "offline": "Offline",
+    "pending": "Pending",
+    "empty": "No friends yet. Search above."
+  },
+  "game": {
+    "yourTurn": "Your Turn",
+    "opponentTurn": "{{name}} is playing…",
+    "draw": "Draw",
+    "uno": "UNO!",
+    "pickColor": "Pick a Color",
+    "win": "You Win!",
+    "lose": "You Lost",
+    "leave": "Leave",
+    "waiting": "Waiting…",
+    "waitingPlayers": "{{current}} / {{total}} players",
+    "cancel": "Cancel",
+    "pointsAdded": "🏆 +50 points added",
+    "wonBy": "{{name}} won",
+    "playAgain": "Play Again",
+    "deckCount": "{{count}} cards",
+    "directionCW": "↻ CW",
+    "directionCCW": "↺ CCW"
+  },
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "ok": "OK"
+  },
+  "color": {
+    "red": "Red",
+    "yellow": "Yellow",
+    "green": "Green",
+    "blue": "Blue"
+  }
+}

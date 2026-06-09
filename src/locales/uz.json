@@ -1,0 +1,98 @@
+{
+  "auth": {
+    "title": "UNO Neon Arena",
+    "subtitle": "Real onlayn o'yinchilar va botlar bilan neon UNO o'yini",
+    "signInGoogle": "Google orqali kirish",
+    "signInPlay": "Play Games orqali kirish",
+    "signInGuest": "Mehmon sifatida kirish",
+    "loading": "Ulanmoqda…",
+    "errorFailed": "Kirish muvaffaqiyatsiz. Qayta urining.",
+    "errorUnknown": "Xato yuz berdi. Qayta urining."
+  },
+  "nick": {
+    "title": "Unikal nik tanlang",
+    "subtitle": "Boshqa o'yinchilar ko'radi. Keyin o'zgartirib bo'lmaydi.",
+    "placeholder": "masalan NeonWolf",
+    "checking": "Tekshirilmoqda…",
+    "available": "Bo'sh ✔",
+    "taken": "Band ✘",
+    "tooShort": "Kamida 3 ta belgi",
+    "invalid": "Faqat harf, raqam va _",
+    "confirm": "Arenaga kirish"
+  },
+  "menu": {
+    "level": "Daraja",
+    "points": "Ball",
+    "play": "O'ynash",
+    "friends": "Do'stlar",
+    "settings": "Sozlamalar",
+    "logout": "Chiqish",
+    "rooms": "O'yin xonalari",
+    "createRoom": "Xona yaratish",
+    "quickPlay": "Tez o'yin",
+    "lang": "Til"
+  },
+  "rooms": {
+    "1v1": "Duel (1v1)",
+    "3p": "3 kishilik",
+    "4p": "4 kishilik",
+    "5p": "5 kishilik",
+    "6p": "6 kishilik",
+    "players": "o'yinchi",
+    "join": "Qo'shilish",
+    "waiting": "Kutilmoqda…",
+    "tabOnline": "Onlayn o'yinchilar",
+    "tabBots": "Botlar bilan",
+    "createNew": "Yangi xona yaratish",
+    "openRooms": "Ochiq xonalar",
+    "noRooms": "Hozircha ochiq xona yo'q. Yuqoridan yangi yarating!",
+    "full": "To'lgan",
+    "youPlus": "Sen + {{count}} bot",
+    "quickPlay4": "Tez o'yin (4 kishilik)",
+    "selectMode": "O'yin turini tanlang",
+    "duel": "Duel",
+    "players4": "4 kishilik",
+    "players6": "6 kishilik",
+    "players8": "8 kishilik"
+  },
+  "friends": {
+    "title": "Do'stlar",
+    "search": "Nik bo'yicha qidirish…",
+    "send": "Qo'shish",
+    "invite": "Taklif qilish",
+    "online": "Onlayn",
+    "offline": "Oflayn",
+    "pending": "Kutilmoqda",
+    "empty": "Hozircha do'st yo'q. Yuqoridan qidiring."
+  },
+  "game": {
+    "yourTurn": "Sizning navbatingiz",
+    "opponentTurn": "{{name}} o'ynamoqda…",
+    "draw": "Olish",
+    "uno": "UNO!",
+    "pickColor": "Rang tanlang",
+    "win": "G'alaba!",
+    "lose": "Mag'lubiyat",
+    "leave": "Chiqish",
+    "waiting": "Kutilmoqda…",
+    "waitingPlayers": "{{current}} / {{total}} o'yinchi",
+    "cancel": "Bekor qilish",
+    "pointsAdded": "🏆 +50 ball qo'shildi",
+    "wonBy": "{{name}} g'olib bo'ldi",
+    "playAgain": "Qayta o'yna",
+    "deckCount": "{{count}} karta",
+    "directionCW": "↻ Soat bo'yicha",
+    "directionCCW": "↺ Soatga qarshi"
+  },
+  "common": {
+    "back": "Orqaga",
+    "cancel": "Bekor",
+    "ok": "OK"
+  },
+  "color": {
+    "red": "Qizil",
+    "yellow": "Sariq",
+    "green": "Yashil",
+    "blue": "Ko'k"
+  }
+}
